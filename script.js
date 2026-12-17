@@ -1,29 +1,33 @@
 class Car {
 	constructor(make,model){
 		this.make =make;
-		this.make = model;
-		this.getMakeModel=getMakeModel;
-		this.getTopSpeed = getTopSpeed ;
-		
+		this.model = model;
 	}
+
+   getMakeModel(){
+return this.make + " " + this.model;
+ ;
 }
-getMakeMdel(){
- console.log((this.getMakeModel()));
 }
+
 
 class SportsCar extends Car {
-	constroctor(make, model, topSpeed){
-		this.topSpeed = topSpeed;
-}
-}
-
+	constructor(make,model,topSpeed){
+super(make, model)
+	this.topSpeed = topSpeed;
+	}
+			
 getTopSpeed(){
-console.log(this.getTopSpeed());
+return this.topSpeed ;
 }
 
-const Car = new SportsCar ("Toyota"," Corolla", 200)
-getMakeModel()
-getTopSpeed()
+}
+
+	
+
+const car = new SportsCar ("Toyota","Corolla", 200)
+ console.log(car.getMakeModel());
+console.log(car.getTopSpeed());
 
 
 // Do not change the code below
