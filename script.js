@@ -20,8 +20,8 @@ class SportsCar extends Car {
 getTopSpeed(){
 console.log(this.getTopSpeed());
 }
-const winddow = new Car("Toyota"," Corolla")
-const window = new SportsCar ("Toyota"," Corolla", 200)
+
+const Car = new SportsCar ("Toyota"," Corolla", 200)
 getMakeModel()
 getTopSpeed()
 
